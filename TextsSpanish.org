@@ -11,7 +11,8 @@ You can find the missing translations by searching the page for "missing".
 |menu.file.addphotos |  | Add photos | Cargar fotos|
 |menu.file.recentfiles | Submenu for list of recently-used files | Recent files | Archivos recientes|
 |menu.file.save | Save as text file (not KML or GPX) | Save as text | Guardar|
-|menu.file.exit |  | Exit | Salir||Key|Description|English|Spanish|menu.online | Online menu, for functions which download from or upload to the internet | Online | Online|
+|menu.file.exit |  | Exit | Salir|
+|menu.online | Online menu, for functions which download from or upload to the internet | Online | Online|
 |menu.track | Track menu | Track | Track|
 |menu.track.undo |  | Undo | Deshacer|
 |menu.track.clearundo | Clear the list of operations to undo | Clear undo list | Despejar la lista de deshacer|
@@ -629,7 +630,7 @@ You can find the missing translations by searching the page for "missing".
 |dialog.3d.altitudefactor |  | Altitude exaggeration factor | Factor de exageración de altura|
 
 ** Confirm messages
-*These are displayed as confirmation in the status bar
+These are displayed as confirmation in the status bar
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -673,7 +674,7 @@ You can find the missing translations by searching the page for "missing".
 |confirm.correlateaudios.single | Confirm one audio clip correlated | audio was correlated | El audio fue correlacionado|
 |confirm.correlateaudios.multi | Confirm more than one audio clip correlated | audios were correlated | Los audios fueron correlacionados|
 
-## Tips, shown just once when appropriate ##|
+** Tips, shown just once when appropriate
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -737,7 +738,7 @@ You can find the missing translations by searching the page for "missing".
 |filetype.audio |  | MP3, OGG, WAV files | Archivos MP3, OGG, WAV|
 
 ** Display components
-*These are all for the side panels showing point/range details
+These are all for the side panels showing point/range details
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -847,7 +848,7 @@ You can find the missing translations by searching the page for "missing".
 |units.degreesfahrenheit | for temperatures in Fahrenheit | Fahrenheit | Fahrenheit|
 |units.degreesfahrenheit.short |  | °F | °F|
 
-## How to combine conditions, such as filters ##|
+** How to combine conditions, such as filters
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -878,7 +879,7 @@ You can find the missing translations by searching the page for "missing".
 |cardinal.w |  | W | O|
 
 ** Undo operations
-*These will be displayed in the undo list after you've performed the operation, to tell you what you did
+These will be displayed in the undo list after you've performed the operation, to tell you what you did
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
