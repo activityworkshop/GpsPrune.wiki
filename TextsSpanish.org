@@ -11,13 +11,12 @@ You can find the missing translations by searching the page for "missing".
 |menu.file.addphotos |  | Add photos | Cargar fotos|
 |menu.file.recentfiles | Submenu for list of recently-used files | Recent files | Archivos recientes|
 |menu.file.save | Save as text file (not KML or GPX) | Save as text | Guardar|
-|menu.file.exit |  | Exit | Salir|
-|menu.online | Online menu, for functions which download from or upload to the internet | Online | Online|
+|menu.file.exit |  | Exit | Salir||Key|Description|English|Spanish|menu.online | Online menu, for functions which download from or upload to the internet | Online | Online|
 |menu.track | Track menu | Track | Track|
 |menu.track.undo |  | Undo | Deshacer|
 |menu.track.clearundo | Clear the list of operations to undo | Clear undo list | Despejar la lista de deshacer|
 |menu.track.markrectangle | Allow you to drag a rectangle and mark all the points inside it | Mark points in rectangle | Marcar puntos dentro de un rectángulo|
-|menu.track.deletemarked | Delete the points which have been marked by compression or rectangle | Delete marked points | Eliminar puntos marcados|
+|function.deletemarked | Delete the points which have been marked by compression or rectangle | Delete marked points | Eliminar puntos marcados|
 |menu.range | Range menu | Range | Rango|
 |menu.range.all | Select all points | Select all | Seleccionar todo|
 |menu.range.none | Select no points | Select none | No seleccionar nada|
@@ -43,6 +42,7 @@ You can find the missing translations by searching the page for "missing".
 |menu.view.browser.bing |  | Bing maps | Mapas Bing|
 |menu.settings | Settings menu | Settings | Preferencias|
 |menu.settings.onlinemode | Checkbox for online / offline mode | Load maps from internet | Cargar mapas de Internet|
+|menu.settings.antialias | Use antialiasing when drawing | Use antialiasing | Usar antialiasing|
 |menu.settings.autosave | Automatically save settings when exiting program | Autosave settings on exit | Auto Guardar|
 |menu.help | Help menu | Help | Ayuda|
 
@@ -103,6 +103,7 @@ You can find the missing translations by searching the page for "missing".
 |function.exportimage | Export map image | Export image | Exportar imagen|
 |function.editwaypointname |  | Edit waypoint name | Editar nombre de waypoint|
 |function.compress | Start the compression algorithms | Compress track | Comprimir track|
+|function.marklifts | For ski tracks, mark all the ski lifts for deletion | Mark uphill lifts | *missing*|
 |function.deleterange | Delete the currently selected range | Delete range | Eliminar rango|
 |function.croptrack | Crop the track to just contain the current selection | Crop track | Truncar track|
 |function.interpolate | Insert new points between each pair of points, equally spaced along straight lines | Interpolate points | Interpolar puntos|
@@ -120,6 +121,7 @@ You can find the missing translations by searching the page for "missing".
 |function.fullrangedetails | Show the additional range details like pace, gradient | Full range details | Detalles adicionales de rango|
 |function.estimatetime | Use typical speeds to estimate how long it would take to cover the current range | Estimate time | Estimar duración|
 |function.learnestimationparams | Use the times in the current track to calculate how to estimate times | Learn time estimation parameters | Apprender parametros por la estimación del tiempo|
+|function.autoplay | Let GpsPrune scroll through the track for you | Autoplay track | *missing*|
 |function.setmapbg | Set the tile server for the background maps | Set map background | Configurar fondo de mapa|
 |function.setpaths | Set the paths to the external programs like gpsbabel | Set program paths | Configurar rutas del programas|
 |function.selectsegment | Select the current segment | Select current segment | Seleccionar segmento actual|
@@ -131,8 +133,8 @@ You can find the missing translations by searching the page for "missing".
 |function.downloadsrtm | Download the height data from SRTM and save it in the disk cache | Download SRTM tiles | Descargar datos de SRTM|
 |function.getwikipedia | Lookup wikipedia articles about places nearby | Get nearby Wikipedia articles | Obtener artículos de Wikipedia cercanos|
 |function.searchwikipedianames | Lookup Wikipedia articles by name | Search Wikipedia by name | Buscar en Wikipedia por nombre|
-|function.searchopencachingde | Search for geocaches near the current point | Search OpenCaching.de | Buscar OpenCaching.de|
-|function.mapillary | Search online for photos near the current point | Search for photos in Mapillary | *missing*|
+|function.searchopencachingde | Search for geocaches near the current point | Search OpenCaching.de | Buscar en OpenCaching.de|
+|function.mapillary | Search online for photos near the current point | Search for photos in Mapillary | Buscar en Mapillary|
 |function.downloadosm | Download the (large) OSM raw data file for the area covered by the current track | Download OSM data for area | Descargar datos OSM del área|
 |function.duplicatepoint | Copy the current point to the end of the track | Duplicate point | Duplicar punto|
 |function.setcolours | Specify the colours used for points, selections, backgrounds | Set colours | Establecer color|
@@ -400,10 +402,11 @@ You can find the missing translations by searching the page for "missing".
 |dialog.gpsies.activity.snowshoe |  | Snowshoeing | Raquetas de nieve|
 |dialog.gpsies.activity.sailing |  | Sailing | Vela|
 |dialog.gpsies.activity.skating | Inline skating, roller blading | Skating | Patinaje|
-|dialog.mapillary.nonefound | Message when no photos found by Mapillary search | No photos found | *missing*|
+|dialog.mapillary.nonefound | Message when no photos found by Mapillary search | No photos found | No se encontraron fotos|
 |dialog.wikipedia.column.name | Column heading: page name in Wikipedia | Article name | Nombre del artículo|
 |dialog.wikipedia.column.distance | Column heading: distance of each point from the centre of view | Distance | Distancia|
 |dialog.wikipedia.nonefound | Message when no points returned from wikipedia | No wikipedia entries found | No se encontraron puntos|
+|dialog.geocaching.nonefound | Message when no points returned from opencaching.de | No geocaches found | *missing*|
 |dialog.correlate.notimestamps | Message when no timestamp information in points | There are no timestamps in the data points, so there is nothing to correlate with the photos. | No hay información de tiempo para los puntos, así que no hay nada que correlacionar con las fotos.|
 |dialog.correlate.nouncorrelatedphotos | Message when all photos are already correlated | There are no uncorrelated photos.\nAre you sure you want to continue? | No hay fotos no correlacionadas.\n¿Está seguro de que desea continuar?|
 |dialog.correlate.nouncorrelatedaudios | Message when all audio clips are already correlated | There are no uncorrelated audios.\nAre you sure you want to continue? | No hay audios no correlacionadas.\n¿Está seguro de que desea continuar?|
@@ -462,12 +465,12 @@ You can find the missing translations by searching the page for "missing".
 |dialog.pastecoordinates.desc |  | Enter or paste the coordinates here | Ingresar o pegar las coordenadas aquí|
 |dialog.pastecoordinates.coords | Label for coordinates entry box | Coordinates | Coordenadas|
 |dialog.pastecoordinates.nothingfound | Error message when coordinates couldn't be parsed | Please check the coordinates and try again | Por favor verificar las coordenadas e intentar nuevamente|
-|dialog.help.help | Popup message to direct to website | Please see\n http://gpsprune.activityworkshop.net/\nfor more information and tips,\nincluding a new PDF user guide you can buy. | Por favor, ver\n http://gpsprune.activityworkshop.net/\npara más información y guías del usuario.|
+|dialog.help.help | Popup message to direct to website | Please see\n http://gpsprune.activityworkshop.net/\nfor more information and tips,\nincluding a PDF user guide you can buy. | Por favor, ver\n http://gpsprune.activityworkshop.net/\npara más información y guías del usuario.|
 |dialog.about.version |  | Version | Versión|
 |dialog.about.build |  | Build | Construcción|
 |dialog.about.summarytext1 |  | GpsPrune is a program for loading, displaying and editing data from GPS receivers. | GpsPrune es un programa para cargar, mostrar y editar datos de receptores GPS.|
 |dialog.about.summarytext2 |  | It is released under the Gnu GPL for free, open, worldwide use and enhancement.<br>Copying, redistribution and modification are permitted and encouraged<br>according to the conditions in the included <code>license.txt</code> file. | Distribuido bajo el GNU GPL para uso libre y gratuito.<br>Se permite (y se anima) la copia, redistribución y modificación de acuerdo<br>a las condiciones incluidas en el archivo <code>licence.txt</code>.|
-|dialog.about.summarytext3 |  | Please see <code style="font-weight:bold">http://activityworkshop.net/</code> for more information and tips, including<br>a new PDF user guide you can buy. | Por favor, ver <code style="font-weight:bold">http://activityworkshop.net/</code> para más información y guías del usuario.|
+|dialog.about.summarytext3 |  | Please see <code style="font-weight:bold">http://activityworkshop.net/</code> for more information and tips, including<br>a PDF user guide you can buy. | Por favor, ver <code style="font-weight:bold">http://activityworkshop.net/</code> para más información y guías del usuario.|
 |dialog.about.languages | languages available in GpsPrune | Available languages | Idiomas disponibles|
 |dialog.about.translatedby | Name or nickname of translator for this language | English text by activityworkshop. | Traducción al español realizada por Miguel, Inés, josatoc y Javier|
 |dialog.about.systeminfo | Tab heading for system information | System info | Informacion del sistema|
@@ -612,6 +615,11 @@ You can find the missing translations by searching the page for "missing".
 |dialog.deletebydate.column.delete | Same but for radio button to DELETE these points (see button.delete) | Delete | Eliminar|
 |dialog.setaltitudetolerance.text.metres | Label to describe input parameter to tolerance (using metres for altitudes) | Limit (in metres) below which small climbs and descents will be ignored | *missing*|
 |dialog.setaltitudetolerance.text.feet | Label to describe input parameter to tolerance (using feet for altitudes) | Limit (in feet) below which small climbs and descents will be ignored | *missing*|
+|dialog.autoplay.duration | Label at top of autoplay dialog specifying how long to play for | Duration (secs) | Duración (seg)|
+|dialog.autoplay.usetimestamps | Checkbox for whether to play using the recorded times or just scroll through points | Use point timestamps | *missing*|
+|dialog.autoplay.rewind | Tooltip for rewind button | Back to beginning | *missing*|
+|dialog.autoplay.pause | Tooltip for pause button | Pause | *missing*|
+|dialog.autoplay.play | Tooltip for play button | Play | *missing*|
 
 ** 3d window
 
@@ -621,7 +629,7 @@ You can find the missing translations by searching the page for "missing".
 |dialog.3d.altitudefactor |  | Altitude exaggeration factor | Factor de exageración de altura|
 
 ** Confirm messages
-*These are displayed as confirmation in the status bar*
+*These are displayed as confirmation in the status bar
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -665,7 +673,7 @@ You can find the missing translations by searching the page for "missing".
 |confirm.correlateaudios.single | Confirm one audio clip correlated | audio was correlated | El audio fue correlacionado|
 |confirm.correlateaudios.multi | Confirm more than one audio clip correlated | audios were correlated | Los audios fueron correlacionados|
 
-** Tips, shown just once when appropriate
+## Tips, shown just once when appropriate ##|
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -729,7 +737,7 @@ You can find the missing translations by searching the page for "missing".
 |filetype.audio |  | MP3, OGG, WAV files | Archivos MP3, OGG, WAV|
 
 ** Display components
-*These are all for the side panels showing point/range details*
+*These are all for the side panels showing point/range details
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -800,6 +808,7 @@ You can find the missing translations by searching the page for "missing".
 |fieldname.speed |  | Speed | Velocidad|
 |fieldname.verticalspeed |  | Vertical speed | Velocidad vertical|
 |fieldname.description |  | Description | Descripción|
+|fieldname.mediafilename | Photo filename or Audio filename | Filename | Archivo|
 
 ** Measurement units
 
@@ -838,7 +847,7 @@ You can find the missing translations by searching the page for "missing".
 |units.degreesfahrenheit | for temperatures in Fahrenheit | Fahrenheit | Fahrenheit|
 |units.degreesfahrenheit.short |  | °F | °F|
 
-** How to combine conditions, such as filters
+## How to combine conditions, such as filters ##|
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
@@ -852,10 +861,10 @@ You can find the missing translations by searching the page for "missing".
 |url.googlemaps | hostname for google maps | maps.google.co.uk | maps.google.es|
 |wikipedia.lang | language code for wikipedia | en | es|
 |openweathermap.lang | language code for openweathermap.org | en | sp|
-|webservice.peakfinder |  | Open Peakfinder.org | *missing*|
-|webservice.geohack |  | Open Geohack page | *missing*|
-|webservice.panoramio |  | Open Panoramio map | *missing*|
-|webservice.opencachingcom |  | Open Opencaching.com | *missing*|
+|webservice.peakfinder |  | Open Peakfinder.org | Abrir Peakfinder.org|
+|webservice.geohack |  | Open Geohack page | Abrir Geohack|
+|webservice.panoramio |  | Open Panoramio map | Abrir mapa Panoramio|
+|webservice.opencachingcom |  | Open Opencaching.com | Abrir Opencaching.com|
 |webservice.opencachingcom.lang | Language supported by opencaching.com | en | es|
 
 
@@ -869,7 +878,7 @@ You can find the missing translations by searching the page for "missing".
 |cardinal.w |  | W | O|
 
 ** Undo operations
-*These will be displayed in the undo list after you've performed the operation, to tell you what you did*
+*These will be displayed in the undo list after you've performed the operation, to tell you what you did
 
 |Key|Description|English|Spanish|
 |-------+-----------+-------+-------|
