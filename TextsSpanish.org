@@ -10,8 +10,6 @@ We haven't had much luck so far in encouraging translations via Github, so as an
 |dialog.exportimage.noimagepossible|Map images need to be cached to disk in order to use them for an export.
 |dialog.learnestimationparams.intro|These are the parameters calculated from this track
 |dialog.learnestimationparams.combine|These parameters can be combined with the current values
-|dialog.setaltitudetolerance.text.metres|Limit (in metres) below which small climbs and descents will be ignored
-|dialog.setaltitudetolerance.text.feet|Limit (in feet) below which small climbs and descents will be ignored
 |dialog.weather.creditnotice|This data is made available by openweathermap.org. Their website has more details.
 
 |confirm.downloadsrtm.none|No files downloaded, they were already in the cache
