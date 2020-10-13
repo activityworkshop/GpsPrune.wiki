@@ -3,4 +3,6 @@ Welcome to the GpsPrune wiki!
 * Translations
 This is an experiment to see if the translations for GpsPrune could be managed via this Github wiki.  Maybe this could be an alternative to the [[http://sourceforge.net/p/prune-gps/wiki/Translations/][Sourceforge wiki]] if it's easier for people to edit here.
 
-As a starting point, here are the missing [[TextsSpanish][Spanish texts]] and some of the missing [[TextsFrench][French texts]] - it would be great if some native speaker could contribute to fill in some blanks and increase the coverage for these languages.
+Great news, thanks to cmoralesmx the Spanish translation set is now complete so we don't need the Spanish wiki page here any more.
+
+As a starting point, here are some of the missing [[TextsFrench][French texts]] - it would be great if some native speaker could contribute to fill in some blanks and increase the coverage.  Maybe somebody would be interested in helping with the Polish too?
