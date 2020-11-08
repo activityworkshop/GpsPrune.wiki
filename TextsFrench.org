@@ -4,11 +4,11 @@ We haven't had much luck so far in encouraging the Spanish translations via Gith
 ** Missing translations
 
 | *Key* | *Description* | *English* | *French*
-|function.marklifts | For ski tracks, mark all the ski lifts for deletion | Mark uphill lifts | 
-|function.createmarkerwaypoints | Create waypoints to mark distance or time intervals | Create marker waypoints | 
-|function.searchosmpois | Lookup OSM points nearby (eg bus stops, restaurants) | Get nearby OSM points | 
-|function.setdisplaysettings | Set options for map display, like how lines and waypoints are drawn | Set display options | 
-|function.selecttimezone | Set the timezone with which point timestamps are displayed | Set timezone | 
+|function.marklifts | For ski tracks, mark all the ski lifts for deletion | Mark uphill lifts | Marquer les remontées mécaniques
+|function.createmarkerwaypoints | Create waypoints to mark distance or time intervals | Create marker waypoints | Création de points de repère
+|function.searchosmpois | Lookup OSM points nearby (eg bus stops, restaurants) | Get nearby OSM points | Recherche de marques OSM à proximité
+|function.setdisplaysettings | Set options for map display, like how lines and waypoints are drawn | Set display options | Préférences d'affichage
+|function.selecttimezone | Set the timezone with which point timestamps are displayed | Set timezone | Fuseau horaire
 
 
 | *Key* | *Description* | *English* | *French*
