@@ -16,7 +16,7 @@ We haven't had much luck so far in encouraging the Spanish translations via Gith
 
 
 | *Key* | *Description* | *English* | *French*
-|tip.useamapcache | Shown when many maps are shown but cache is off | By setting up a disk cache (Settings -> Save maps to disk)\nyou can speed up the display and reduce network traffic. | By setting up a disk cache (Pr\u00e9f\u00e9rences -> Enregistrer les cartes sur le disque)\nyou can speed up the display and reduce network traffic.
+|tip.useamapcache | Shown when many maps are shown but cache is off | By setting up a disk cache (Settings -> Save maps to disk)\nyou can speed up the display and reduce network traffic. | By setting up a disk cache (Préférences -> Enregistrer les cartes sur le disque)\nyou can speed up the display and reduce network traffic.
 |tip.learntimeparams | Shown when estimate is called but no learn has been done | The results will be more accurate if you use\nTrack -> Learn time estimation parameters\non your recorded tracks. | The results will be more accurate if you use\nTrace -> Apprentissage de l'estimation\non your recorded tracks.
 |tip.downloadsrtm | Shown when many SRTM lookups have been made with online calls | You can speed this up by setting up a disk cache\nto save the SRTM data locally. |
 |tip.usesrtmfor3d | Shown when a 3d view is requested but track doesn't have altitudes | This track doesn't have altitudes.\nYou can use the SRTM functions to get approximate\naltitudes for the 3d view. | 
